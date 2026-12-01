@@ -40,6 +40,19 @@ skipped where it isn't installed.
 Keep pull requests focused on one change, add or update tests for behaviour changes, and add a line under
 "Unreleased" in [CHANGELOG.md](CHANGELOG.md) when users will notice the difference.
 
+## How a change gets into main
+
+`main` is protected: nobody pushes to it directly, and it can't be force-pushed or deleted.
+
+1. Fork the repository and work on a branch in your fork.
+2. Open a pull request against `main`. For anything bigger than a small fix, open or comment on an issue
+   first; [ROADMAP.md](ROADMAP.md) lists ideas that are welcome.
+3. CI runs once a maintainer approves it (workflows from forks don't run automatically). It must pass.
+4. A maintainer reviews the change. Every pull request needs that approval before it can be merged, and
+   new commits pushed after an approval need a fresh one.
+
+Never put API keys, logs with personal text, or other private data in a commit, issue or pull request.
+
 ## Building the installer locally
 
 ```powershell

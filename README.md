@@ -129,8 +129,8 @@ Tests, lint and building the installer are covered in [CONTRIBUTING.md](CONTRIBU
 
 ## Contributing
 
-Bug reports, ideas and pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md) and the
-[architecture overview](docs/ARCHITECTURE.md).
+Bug reports, ideas and pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md), the
+[roadmap](ROADMAP.md) and the [architecture overview](docs/ARCHITECTURE.md).
 
 ## License
 
